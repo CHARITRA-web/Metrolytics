@@ -24,6 +24,19 @@ The project combines data analysis, visualization, and predictive modeling into 
 - **Data Visualization:** Interactive charts and graphical representations.
 - **Dashboard:** Streamlit-based interface for exploring analytical insights.
 - **Model Evaluation:** Evaluate prediction performance using regression metrics.
+## 🖥️ Dashboard Preview
+
+### Main Dashboard
+
+The Metrolytics dashboard provides an interactive overview of Chennai Metro passenger demand, including daily traffic trends, weekday and weekend comparisons, and passenger distribution across different time slots.
+
+![Metrolytics Dashboard Overview](screenshots/dashboard-overview.webp)
+
+### Passenger Demand Prediction
+
+The prediction module uses a trained Random Forest Regressor to forecast hourly passenger demand and identify expected peak travel hours.
+
+![Metrolytics Prediction Dashboard](screenshots/dashboard-prediction.webp)
 
 ## 🛠️ Technologies Used
 
